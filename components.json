@@ -1,0 +1,109 @@
+{
+  "$schema": "https://expokit.in/schema.json",
+  "aliases": {
+    "components": "@/components",
+    "lib": "@/lib",
+    "hooks": "@/hooks"
+  },
+  "paths": {
+    "components": "components",
+    "lib": "lib",
+    "hooks": "hooks",
+    "app": "app"
+  },
+  "installed": {
+    "button": {
+      "version": "0.5.7",
+      "kitVersion": 6
+    },
+    "card": {
+      "version": "0.5.7",
+      "kitVersion": 6
+    },
+    "progress": {
+      "version": "0.5.7",
+      "kitVersion": 6
+    },
+    "segmented-control": {
+      "version": "0.5.7",
+      "kitVersion": 6
+    },
+    "stepper": {
+      "version": "0.5.7",
+      "kitVersion": 6
+    },
+    "switch": {
+      "version": "0.5.7",
+      "kitVersion": 6
+    },
+    "slider": {
+      "version": "0.5.7",
+      "kitVersion": 6
+    },
+    "toast": {
+      "version": "0.5.7",
+      "kitVersion": 6
+    },
+    "confetti": {
+      "version": "0.5.7",
+      "kitVersion": 6
+    },
+    "checkbox": {
+      "version": "0.5.7",
+      "kitVersion": 6
+    },
+    "list-item": {
+      "version": "0.5.7",
+      "kitVersion": 6
+    },
+    "badge": {
+      "version": "0.5.7",
+      "kitVersion": 6
+    },
+    "chip-group": {
+      "version": "0.5.7",
+      "kitVersion": 6
+    },
+    "dialog": {
+      "version": "0.5.7",
+      "kitVersion": 6
+    },
+    "stateful-button": {
+      "version": "0.5.7",
+      "kitVersion": 6
+    },
+    "liquidglass-tab": {
+      "version": "0.5.7"
+    }
+  },
+  "files": {
+    "components/ui/button.tsx": "4204f7b3170647799564eb508fa218156b15d7451309b261658577754d38e7cd",
+    "lib/kit.tsx": "39c42ff0b7039fe9aba81f9bf230df81f26a9ec2eb2287337625adc71561a334",
+    "components/ui/card.tsx": "fc6aff7a23126045370d0690410ce81b44580115369d521fa8ce4221e76b7a5c",
+    "components/ui/progress.tsx": "9de2809a4133c3d02ef27a3efdef0152b8a358de6aeb49a9ed2199e8761217f0",
+    "components/ui/segmented-control.tsx": "4d344529dab4471c356f1c08aaa1ebe163466488da649a25df988bfa40d1a0e3",
+    "components/ui/stepper.tsx": "f01dc44efffb0b824f4ff61dadbdd5848d152b0347540e5c8ba687525e8f50d8",
+    "components/ui/switch.tsx": "88611ae4d875f75d60d8d7decb18bff8d14f14f99f6f8441d131d5be09cb4480",
+    "components/ui/slider.tsx": "187dffd934a49c54344f10232bbec73bb3f25f951fcaf10ca53c4c38ea356eb9",
+    "components/ui/toast.tsx": "c322203c0c51bd501eadce5d0cb717278a8e739e2fe0e3a6b6d2bb64ba064f15",
+    "components/ui/confetti.tsx": "106109b584261d8130b9a2ab5c5cfaffbed6b41b94d212e79cb8483ffc9efa91",
+    "components/ui/checkbox.tsx": "890288e6b5f1becdb5fd7ee2a01cc5bbd74f03924f6512188d7ec8f8de9b6073",
+    "components/ui/list-item.tsx": "0425ddc03ae15ae2e54dc6f790daa873480765be7f972cf22a7c41341c110f70",
+    "components/ui/badge.tsx": "c9dd4d14d47d3e671cb8c5c3b0d18962c9d101ab123d4531f24693fd54892cbb",
+    "components/ui/chip-group.tsx": "050951812167709a2ea47de67fbd9c78b068e77f8d00435cccef5c6a021edb23",
+    "components/ui/dialog.tsx": "90d0cf44899b9fa56bb810b0510460b4988a6610bc2d51f21fadef314efe9975",
+    "components/ui/stateful-button.tsx": "dbf3259f58e32c50549c8769f241ca295d4ee14f45fba861960d89850212c801",
+    "app/(tabs)/_layout.tsx": "5a3c9b3974cdfbf64f180be1ce3a71598053186690640dc1c21888e968a79ce6",
+    "app/(tabs)/alerts.tsx": "44b4f23f2e6f0d78d9e3620d15ef109f7562a8b7d490424e538bc41dffb0ffe3",
+    "app/(tabs)/explore.tsx": "42cf49b694d4816aa09b88250b6f830729ed9edc700aa210449c34d0044c04d9",
+    "app/(tabs)/index.tsx": "5ac879fbc920eefe350dfb116a0db1a212b5ee3bddaf8d21a4da0c9253f5a397",
+    "app/(tabs)/profile.tsx": "b7925d4fb382323e8487daa5310e6b842b1c0a0c2d108eb45faa389a2e030943",
+    "app/_layout.tsx": "d82892045570c5692629f6fb08f4f126bc054d674ded7d4428bc5589fa6e5999",
+    "components/GlassTabBar.tsx": "9637dbeae769f3dc783c09705c376725fee34e6afa7481d931908ea256f3ecce",
+    "components/LiquidGlassTabs.tsx": "74c5ed8ae4967385d38cda05a8a53b5730de66af0d25c9c815e6c20bd65e7a5e",
+    "components/TabScreen.tsx": "b180390d1f34fe4a3f962072ffff382f5ebc0d780a7cd668264d2e896a3a9b4a",
+    "lib/tab-bar.ts": "31d5ea1910b369187d6ff089b361b29ac355b7b2cfbeae849394252968beed90",
+    "lib/tab-icons.ts": "6fa1aa729d485bbcee5cfd8ff5cd07f87a796c73199b4861188e4a706797cba3",
+    "lib/tabs.ts": "814be41fa86031aacab8d02d6007036f279a9cacdda22eb83d305c58e9f8cd82"
+  }
+}
